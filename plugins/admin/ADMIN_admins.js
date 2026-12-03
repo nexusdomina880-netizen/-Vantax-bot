@@ -1,5 +1,3 @@
-//Plugin by Elixir, Punisher & 888 staff
-
 const handler = async (m, { conn, participants, groupMetadata, args }) => {
   const groupAdmins = participants.filter(p => p.admin)
   const mentionList = groupAdmins.map(p => p.id)
@@ -16,8 +14,8 @@ const handler = async (m, { conn, participants, groupMetadata, args }) => {
     .join('\n')
 
   const text = `
-⚠️ *RICHIAMO ADMIN 888*
-Segnalazione staff del gruppo
+⚠️ *SVEGLIA ADMIN VANTAX*
+segnala staff del gruppo
 
 📝 *Messaggio*
 ${message}
