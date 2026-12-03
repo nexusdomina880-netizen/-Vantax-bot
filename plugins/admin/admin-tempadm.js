@@ -1,8 +1,3 @@
-// Plugin by elixir, punisher & 888 staff
-
-
-
-
 const handler = async (m, { conn, text, usedPrefix, command, isAdmin, isOwner, isROwner }) => {
   const { verifyGroupAdmin, verifyBotAdmin, isOwnerJid } = await import('../../lib/moderation.js')
   let adminNow = !!(isAdmin || isOwner || isROwner)
