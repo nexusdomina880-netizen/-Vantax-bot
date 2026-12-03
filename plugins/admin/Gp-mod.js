@@ -1,7 +1,6 @@
-//Plugin by the punisher 
 let handler = async (m, { conn, text, command, usedPrefix, isOwner, isAdmin }) => {
     if (!isOwner && !isAdmin) 
-        return m.reply("❌ Questo comando è riservato al proprietario del bot o agli admin del gruppo.")
+        return m.reply("❌ Questo comando è solo per i proprietario del bot o agli admin del gruppo.")
 
     let chatId = m.chat
     if (!global.db.data.chats[chatId]) global.db.data.chats[chatId] = {}
@@ -25,7 +24,7 @@ let handler = async (m, { conn, text, command, usedPrefix, isOwner, isAdmin }) =
 
         return m.reply(
             `🛡️ *Moderatore aggiunto*\n` +
-            `@${who.split('@')[0]} ora può usare i comandi admin (eccetto gestione ruoli).\n\n` +
+            `@${who.split('@')[0]} ora può usare i comandi admin (tranne gestione ruoli).\n\n` +
             `Digita *.mods* per vedere il pannello moderatori.`,
             null,
             { mentions: [who] }
