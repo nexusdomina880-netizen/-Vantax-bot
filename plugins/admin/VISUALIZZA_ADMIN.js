@@ -21,7 +21,7 @@ handler.groupParticipantsUpdate = async function ({ id, participants = [], actio
     key: {
       participants: '0@s.whatsapp.net',
       fromMe: false,
-      id: promoted ? '888Promozione' : '888Retrocessione'
+      id: promoted ? 'Promozione' : 'Retrocessione'
     },
     message: {
       locationMessage: {
