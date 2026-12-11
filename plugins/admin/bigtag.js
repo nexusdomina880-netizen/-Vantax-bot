@@ -1,4 +1,3 @@
-// Plugin by elixir, punisher & 888 staff
 import { isAfk, isParticipantAfk } from '../../lib/afk.js'
 
 const handler = async (m, { conn, text, participants }) => {
