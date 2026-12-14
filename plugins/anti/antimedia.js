@@ -1,5 +1,3 @@
-//Plugin by Elixir, Punisher & 888 staff - AntiMedia Module (blocks risky media)
-
 export async function before(m, { conn, isAdmin, isBotAdmin, isOwner, isROwner }) {
   if (m.fromMe) return true;
   if (m.isBaileys && m.fromMe) return true;
@@ -34,7 +32,7 @@ export async function before(m, { conn, isAdmin, isBotAdmin, isOwner, isROwner }
     });
 
     await conn.sendMessage(m.chat, {
-      text: `🚫 *AntiMedia attivato*\n\n👤 @${m.sender.split('@')[0]}\n📝 File potenzialmente pericoloso rimosso`,
+      text: `🚫 *AntiMedia attivato by Vantax bot*\n\n👤 @${m.sender.split('@')[0]}\n📝 File potenzialmente pericoloso rimosso`,
       mentions: [m.sender]
     });
 
