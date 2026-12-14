@@ -1,5 +1,3 @@
-//Plugin by Elixir, Punisher & 888 staff
-
 import {
   ROLES,
   addWarn,
@@ -119,7 +117,7 @@ export async function before(m, { conn, isAdmin, isBotAdmin }) {
 
   await conn.sendMessage(m.chat, {
     text:
-`🚫 *AntiTrava attivato*
+`🚫 *AntiTrava attivato by vantax bot*
 
 👤 @${m.sender.split('@')[0]}
 📝 Messaggio rimosso perché potenzialmente crash/trava
