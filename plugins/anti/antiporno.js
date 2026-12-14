@@ -1,4 +1,3 @@
-// Plugin by elixir
 import { LIMITS } from '../../lib/moderation.js'
 
 const PORN_PATTERNS = [
@@ -117,7 +116,7 @@ export async function before(m, { conn, isAdmin, isBotAdmin, isMods, isOwner, is
 
   await conn.sendMessage(m.chat, {
     text:
-      `⚠️ *AVVERTIMENTO AUTOMATICO*\n` +
+      `⚠️ *AVVERTIMENTO AUTOMATICO BY VANTAX*\n` +
       `👤 Target: ${tag}\n` +
       `📝 Motivo: Contenuti non consentiti in questo gruppo\n` +
       `📊 Sanzioni: [ ${user.warn}/${maxWarn} ]\n\n` +
