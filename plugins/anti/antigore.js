@@ -1,4 +1,3 @@
-// Plugin by elixir
 import { LIMITS } from '../../lib/moderation.js'
 
 const GORE_PATTERNS = [
