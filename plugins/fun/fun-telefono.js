@@ -112,7 +112,7 @@ Inserisci un modello reale.`
 📊 *Valutazione*
 ➜ ${voto}/10
 
-> 𝟴𝟴𝟴 𝗕𝗢𝗧`
+> 𝗩𝗔𝗡𝗧𝗔𝗫 𝗕𝗢𝗧`
 
   m.reply(risposta.trim())
 }
