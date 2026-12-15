@@ -1,4 +1,3 @@
-// Plugin by Elixir & 888 staff
 import fetch from 'node-fetch'
 
 const domandeLocali = [
