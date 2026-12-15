@@ -1,4 +1,3 @@
-// Plugin by elixir, punisher & 888 staff
 
 let user = a => '@' + a.split('@')[0]
   let handler = async (m, { conn, command, text, groupMetadata, usedPrefix, args}) => {
