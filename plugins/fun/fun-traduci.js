@@ -112,7 +112,7 @@ let handler = async (m, { conn, args }) => {
 
     return conn.reply(
       m.chat,
-      `🌍 *TRADUZIONE 888*\n📝 Originale: ${text}\n🌐 Lingua: ${langInput} (${targetLang})\n\n🔹 Risultato: ${translatedText}`,
+      `🌍 *TRADUZIONE VANTAX*\n📝 Originale: ${text}\n🌐 Lingua: ${langInput} (${targetLang})\n\n🔹 Risultato: ${translatedText}`,
       m
     );
   } catch (error) {
