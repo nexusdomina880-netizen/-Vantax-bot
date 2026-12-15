@@ -1,4 +1,3 @@
-// Plugin by The Punisher, elixir & 888 staff
 
 let handler = async (m, { conn, command, text }) => {
 let target = m.mentionedJid?.[0] 
