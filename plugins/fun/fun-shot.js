@@ -28,7 +28,7 @@ Menziona qualcuno da colpire.`
         m.chat,
         {
             text:
-`🔫 *AZIONE 888*
+`🔫 *AZIONE VANTAX*
 @${who.split('@')[0]} è stato colpito da @${m.sender.split('@')[0]}.
 Mira pessima, intento chiarissimo.`,
             mentions: [who, m.sender],
@@ -54,7 +54,7 @@ Mira pessima, intento chiarissimo.`,
     conn.sendMessage(m.chat, { react: { text: '', key: msg.key } });
 };
 
-handler.command = ['shot'];
+handler.command = ['mira'];
 handler.help = ['shot @tag'];
 handler.tags = ['fun'];
 
