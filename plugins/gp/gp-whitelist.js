@@ -1,4 +1,3 @@
-//Plugin by Elixir, Punisher & 888 staff
 
 import { readWhitelist, writeWhitelist, clearWhitelist } from '../../lib/whitelist.js'
 
