@@ -1,4 +1,3 @@
-// by Elixir, Punisher & 888 staff
 import fetch from 'node-fetch'
 
 const apis = {
