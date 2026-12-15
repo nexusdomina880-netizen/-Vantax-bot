@@ -1,10 +1,10 @@
 let handler = async (m, { conn, text, usedPrefix, command }) => {
   let chat = global.db.data.chats[m.chat];
 
-  // MENU USO — GRAFICA PREMIUM 888
+  // MENU USO — GRAFICA PREMIUM VANTAX
   if (!text) {
     return m.reply(
-`⚙️ *SET ADDIO 888*
+`⚙️ *SET ADDIO VANTAX*
 
 📌 *Variabili disponibili*
 • @user — Menziona l’utente  
@@ -23,7 +23,7 @@ ${chat.sBye || '@user ha lasciato il gruppo (predefinito)'}
     );
   }
 
-  // RESET — GRAFICA PREMIUM 888
+  // RESET — GRAFICA PREMIUM VANTAX
   if (text.toLowerCase() === 'reset') {
     delete chat.sBye;
     return m.reply(
@@ -39,7 +39,7 @@ Il messaggio di addio è stato ripristinato.
     );
   }
 
-  // SETTAGGIO — GRAFICA PREMIUM 888
+  // SETTAGGIO — GRAFICA PREMIUM VANTAX
   chat.sBye = text;
 
   m.reply(
