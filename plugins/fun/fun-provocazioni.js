@@ -1,4 +1,3 @@
-// Plugin by elixir & Axtral_WiZaRd
 
 const EMOJI_PROVOCATORIE = [
   '🤢', '🤡', '🥴', '🫪', '🫩',
