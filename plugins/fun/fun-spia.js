@@ -1,4 +1,3 @@
-// Plugin by Elixir, Punisher & 888 staff
 
 let handler = async (m, { conn, participants }) => {
     const who = m.mentionedJid?.[0] || m.quoted?.sender || m.sender
