@@ -1,4 +1,3 @@
-//Plugin by 888 staff
 function sleep(ms) {
   return new Promise(resolve => setTimeout(resolve, ms));
 }
