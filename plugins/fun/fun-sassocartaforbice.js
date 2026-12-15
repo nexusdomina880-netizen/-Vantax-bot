@@ -5,7 +5,7 @@ let handler = async (m, { conn, text, command, usedPrefix, args }) => {
   let sceltaUtente = args[0]?.toLowerCase();
 
   // ───────────────────────────────
-  // 🔥 SCELTA NON VALIDA — 888
+  // 🔥 SCELTA NON VALIDA — VANTAX
   // ───────────────────────────────
   if (!sceltaUtente || !opzioni.includes(sceltaUtente)) {
     return await conn.reply(
@@ -23,7 +23,7 @@ let handler = async (m, { conn, text, command, usedPrefix, args }) => {
   let scommessa = parseInt(args[1]);
 
   // ───────────────────────────────
-  // 🔥 IMPORTO NON VALIDO — 888
+  // 🔥 IMPORTO NON VALIDO — VANTAX
   // ───────────────────────────────
   if (isNaN(scommessa) || scommessa <= 0) {
     return await conn.reply(
@@ -37,23 +37,23 @@ let handler = async (m, { conn, text, command, usedPrefix, args }) => {
   }
 
   // ───────────────────────────────
-  // 🔥 SOLDI INSUFFICIENTI — 888
+  // 🔥 SOLDI INSUFFICIENTI — VANTAX
   // ───────────────────────────────
   if (scommessa > users.money) {
     throw `╭━━━〔 ❌ *FONDI INSUFFICIENTI* 〕━━━┈
-┃ Ti mancano *${scommessa - users.money} 888COIN*
+┃ Ti mancano *${scommessa - users.money} VXCOIN*
 ┃ per effettuare questa scommessa.
 ╰━━━━━━━━━━━━━━━━━━┈`;
   }
 
   // ───────────────────────────────
-  // 🔥 LOGICA DEL GIOCO — 888
+  // 🔥 LOGICA DEL GIOCO — VANTAX
   // ───────────────────────────────
   let sceltaBot = opzioni[Math.floor(Math.random() * opzioni.length)];
   let risultato;
 
   // ───────────────────────────────
-  // 🔥 PAREGGIO — 888
+  // 🔥 PAREGGIO — VANTAX
   // ───────────────────────────────
   if (sceltaUtente === sceltaBot) {
     risultato =
@@ -64,7 +64,7 @@ let handler = async (m, { conn, text, command, usedPrefix, args }) => {
   }
 
   // ───────────────────────────────
-  // 🔥 VITTORIA — 888
+  // 🔥 VITTORIA — VANTAX
   // ───────────────────────────────
   else if (
     (sceltaUtente === "sasso" && sceltaBot === "forbice") ||
@@ -78,13 +78,13 @@ let handler = async (m, { conn, text, command, usedPrefix, args }) => {
 `╭━━━〔 🎉 *HAI VINTO!* 〕━━━┈
 ┃ Scelta del bot: *${sceltaBot}*
 ┃━━━━━━━━━━━━━━━━━━
-┃ 💰 Vincita: *${vincita} 888COIN*
-┃ 💼 Saldo attuale: *${users.money} 888COIN*
+┃ 💰 Vincita: *${vincita} VXCOIN*
+┃ 💼 Saldo attuale: *${users.money} VXCOIN*
 ╰━━━━━━━━━━━━━━━━━━┈`;
   }
 
   // ───────────────────────────────
-  // 🔥 SCONFITTA — 888
+  // 🔥 SCONFITTA — VANTAX
   // ───────────────────────────────
   else {
     users.money -= scommessa;
@@ -93,8 +93,8 @@ let handler = async (m, { conn, text, command, usedPrefix, args }) => {
 `╭━━━〔 ❌ *HAI PERSO* 〕━━━┈
 ┃ Scelta del bot: *${sceltaBot}*
 ┃━━━━━━━━━━━━━━━━━━
-┃ 💸 Perdita: *${scommessa} 888COIN*
-┃ 💼 Saldo attuale: *${users.money} 888COIN*
+┃ 💸 Perdita: *${scommessa} VXCOIN*
+┃ 💼 Saldo attuale: *${users.money} VXCOIN*
 ╰━━━━━━━━━━━━━━━━━━┈`;
   }
 
