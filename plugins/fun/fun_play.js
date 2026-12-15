@@ -1,4 +1,3 @@
-// Plugin by Elixir, Punisher & 888 Staff
 import yts from 'yt-search'
 import { exec } from 'child_process'
 import fs from 'fs'
@@ -35,14 +34,15 @@ ${usedPrefix + command} <nome canzone>`
     // MENU — SOLO PULSANTI
     if (!isDownloadCommand) {
       const infoMsg = `
-─── 𝟴𝟴𝟴 𝗣𝗟𝗔𝗬𝗘𝗥 ───
+╔═══ 𝗩𝗔𝗡𝗧𝗔𝗫 𝗕𝗢𝗧 ═══╗
+      𝗕𝗢𝗠𝗕𝗔 𝗧𝗥𝗢𝗩𝗔𝗧𝗔 
 
-🎵 *Titolo:* ${vid.title}
-⏱️ *Durata:* ${vid.timestamp}
-👤 *Canale:* ${vid.author.name}
-👁️ *Visualizzazioni:* ${vid.views.toLocaleString()}
+🎧 ${vid.title}
+👑 ${vid.author.name}
+⏱️ ${vid.timestamp} — 👁️ ${vid.views.toLocaleString()}
 
-👇 *Scegli il formato:*`.trim()
+🔥 NON È UNA CANZONE, È UN'ARMA
+👇 DIMMI COME LA VUOI:`.trim()
 
                               const buttons = [
         { buttonId: `${usedPrefix}playaud ${url}`, buttonText: { displayText: '🎧 𝐌𝐏𝟑' }, type: 1 },
@@ -52,7 +52,7 @@ ${usedPrefix + command} <nome canzone>`
       const buttonMessage = {
         image: { url: vid.thumbnail },
         caption: infoMsg,
-        footer: '𝟴𝟴𝟴 𝗕𝗢𝗧 • Downloader',
+        footer: '𝗩𝗔𝗡𝗧𝗔𝗫 𝗕𝗢𝗧 • Downloader',
         buttons: buttons,
         headerType: 4
       }
@@ -134,6 +134,6 @@ ${usedPrefix + command} <nome canzone>`
 
 handler.help = ['play']
 handler.tags = ['downloader']
-handler.command = /^(play|playaud|playvid)$/i
+handler.command = /^(play|playaud|playvid|song)$/i
 
 export default handler
