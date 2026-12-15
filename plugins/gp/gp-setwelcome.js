@@ -1,10 +1,9 @@
-// Plugin by elixir & punisher
 let handler = async (m, { conn, text, usedPrefix, command }) => {
   let chat = global.db.data.chats[m.chat];
 
   if (!text) {
     return m.reply(
-`⚙️ *SET WELCOME 888*
+`⚙️ *SET WELCOME VANTAX*
 
 📌 *Variabili disponibili*
 • @user — Menziona l’utente  
