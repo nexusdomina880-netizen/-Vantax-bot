@@ -1,5 +1,3 @@
-//Plugin by Elixir, Punisher & 888 staff
-
 import jsQR from 'jsqr'
 import webp from 'node-webpmux'
 
