@@ -1,4 +1,3 @@
-// Plugin by elixir, punisher & 888 staff
 import { importCanvas } from '../../lib/canvas-fallback.js'
 
 let unoSession = {}
