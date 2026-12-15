@@ -1,4 +1,3 @@
-//Plugin by Elixir
 import Jimp from 'jimp';
 
 const clamp255 = (v) => (v < 0 ? 0 : v > 255 ? 255 : v);
