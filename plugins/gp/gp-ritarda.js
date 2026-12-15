@@ -1,4 +1,3 @@
-// Plugin by 888 — Grafica Moderatori 888 Minimal
 const sessions = new Map()
 const scheduledTasks = new Map()
 let restored = false
