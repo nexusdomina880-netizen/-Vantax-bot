@@ -1,4 +1,3 @@
-// Plugin by Elixir, Punisher & 888 Staff
 import { spawn } from 'child_process'
 import fs from 'fs'
 import path from 'path'
