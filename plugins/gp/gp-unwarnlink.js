@@ -1,4 +1,3 @@
-//Plugin by Elixir, Punisher & 888 staff
 
 let handler = async (m, { conn }) => {
   const who = m.mentionedJid && m.mentionedJid[0] ? m.mentionedJid[0] : null
