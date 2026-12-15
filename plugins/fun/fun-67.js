@@ -1,4 +1,3 @@
-//Plugin by Elixir
 import fs from 'fs';
 import path from 'path';
 import { exec } from 'child_process';
