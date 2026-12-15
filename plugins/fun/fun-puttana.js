@@ -1,4 +1,3 @@
-//Plugin by Gab, Lucifero & 888 staff
 
 let handler = async (m, { conn, command, text }) => {
 let target = m.mentionedJid?.[0] 
@@ -10,8 +9,8 @@ let number = target.split("@")[0]
 
 
     let finalPhrase = width >= 30 
-        ?"𝐞𝐜𝐜𝐨 𝐚 𝐯𝐨𝐢 𝐥𝐚 𝐧𝐮𝐨𝐯𝐚 𝐛𝐚𝐭𝐭𝐨𝐧𝐚!\n━━━━━━━━━━━━━━━━━━\n> 𝟴𝟴𝟴 𝗕𝗢𝗧"
-        : "𝐜𝐨𝐦𝐩𝐥𝐢𝐦𝐞𝐧𝐭𝐢, 𝐬𝐞𝐦𝐩𝐫𝐞 𝐝𝐢𝐠𝐧𝐢𝐭𝐚̀.\n━━━━━━━━━━━━━━━━━━\n> 𝟴𝟴𝟴 𝗕𝗢𝗧";
+        ?"𝐞𝐜𝐜𝐨 𝐚 𝐯𝐨𝐢 𝐥𝐚 𝐧𝐮𝐨𝐯𝐚 𝐛𝐚𝐭𝐭𝐨𝐧𝐚!\n━━━━━━━━━━━━━━━━━━\n> 𝗩𝗔𝗡𝗧𝗔𝗫 𝗕𝗢𝗧"
+        : "𝐜𝐨𝐦𝐩𝐥𝐢𝐦𝐞𝐧𝐭𝐢, 𝐬𝐞𝐦𝐩𝐫𝐞 𝐝𝐢𝐠𝐧𝐢𝐭𝐚̀.\n━━━━━━━━━━━━━━━━━━\n> 𝗩𝗔𝗡𝗧𝗔𝗫 𝗕𝗢𝗧";
 
 
     let message = `
