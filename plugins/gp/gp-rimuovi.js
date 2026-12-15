@@ -1,7 +1,7 @@
 import fs from 'fs'
 
 const GIF_PATH = './icone/kick.mp4'
-const PROTETTI = ['79524931364']
+const PROTETTI = ['393501989497']
 
 var handler = async (m, { conn, participants }) => {
     try {
@@ -62,7 +62,7 @@ var handler = async (m, { conn, participants }) => {
 
 handler.help = ['kick']
 handler.tags = ['gruppo']
-handler.command = /^(kick|paki|ban|abdul)$/i
+handler.command = /^(kick|ban|)$/i
 handler.group = true
 handler.mods = true
 handler.admin = true
