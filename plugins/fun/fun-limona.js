@@ -1,4 +1,3 @@
-﻿// Plugin by Elixir
 const tag = (jid = '') => '@' + String(jid).split('@')[0].split(':')[0];
 
 function buildContextMsg(title) {
