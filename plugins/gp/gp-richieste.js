@@ -1,4 +1,3 @@
-//Plugin by Punisher, Elixir & 888 staff
 
 const ACTIONS = {
   accetta: 'approve',
