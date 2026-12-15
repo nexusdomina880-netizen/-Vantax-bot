@@ -9,8 +9,8 @@ let handler = async (m, { conn, command, text }) => {
 
   let finalPhrase =
     width >= 30
-      ? "⚠️ *Attenzione!* Potrebbe esserci uno sbirro tra noi.\n> 888 BOT"
-      : "Mh, direi che possiamo stare tranquilli.\n> 888 BOT"
+      ? "⚠️ *Attenzione!* Potrebbe esserci uno sbirro tra noi.\n> VANTAX BOT"
+      : "Mh, direi che possiamo stare tranquilli.\n> 𝗩𝗔𝗡𝗧𝗔𝗫 𝗕𝗢𝗧"
 
   let message = 
 `🔍 *Analisi in corso...*
