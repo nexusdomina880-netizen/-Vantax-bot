@@ -1,4 +1,3 @@
-// Plugin by Elixir & 888 staff
 
 const segni = {
   'ariete': { emoji: '♈', date: '21 Mar - 19 Apr' },
@@ -85,7 +84,7 @@ let handler = async (m, { conn, text, usedPrefix, command }) => {
     `━━━━━━━━━━━━━━━━━━\n` +
     `🍀 *FORTUNA*\n┃ ${pickRandom(frasi.fortuna)}\n` +
     `━━━━━━━━━━━━━━━━━━\n` +
-    `✨ Generato da 𝟴𝟴𝟴 𝗕𝗢𝗧`
+    `✨ Generato da 𝗩𝗔𝗡𝗧𝗔𝗫 𝗕𝗢𝗧`
 
   await m.reply(result)
 }
