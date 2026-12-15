@@ -1,5 +1,3 @@
-//Plugin by Gab, Lucifero & 888 staff
-
 
 
 import { createCanvas, loadImage } from 'canvas';
