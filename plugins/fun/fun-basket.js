@@ -1,4 +1,3 @@
-//Plugin by Elixir, Punisher & 888 staff
 
 global.basket = global.basket || {}
 
