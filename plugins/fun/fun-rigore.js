@@ -8,7 +8,7 @@ let handler = async (m, { conn, command }) => {
   user.rigori = user.rigori || { goal: 0 }
 
   // ───────────────────────────────
-  // 🔥 AVVIO RIGORE — 888
+  // 🔥 AVVIO RIGORE — VANTAX
   // ───────────────────────────────
   if (command === "rigore") {
 
@@ -16,7 +16,7 @@ let handler = async (m, { conn, command }) => {
 
     return conn.sendMessage(m.chat, {
       text:
-`╭━━━〔 ⚽ *RIGORE 888* 〕━━━┈
+`╭━━━〔 ⚽ *RIGORE VANTAX* 〕━━━┈
 ┃ Scegli dove tirare:
 ┃━━━━━━━━━━━━━━━━━━
 ┃ 🟢 Sinistra
@@ -33,7 +33,7 @@ let handler = async (m, { conn, command }) => {
   }
 
   // ───────────────────────────────
-  // 🔥 TIRA IL RIGORE — 888
+  // 🔥 TIRA IL RIGORE — VANTAX
   // ───────────────────────────────
   if (command === "tira") {
 
@@ -84,7 +84,7 @@ let handler = async (m, { conn, command }) => {
   }
 
   // ───────────────────────────────
-  // 🔥 CLASSIFICA RIGORI — 888
+  // 🔥 CLASSIFICA RIGORI — VANTAX
   // ───────────────────────────────
   if (command === "toprigori") {
 
