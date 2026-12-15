@@ -1,4 +1,3 @@
-//Plugin by Elixir, Punisher & 888 staff
 
 let handler = async (m, { conn }) => {
   const groupMetadata = await conn.groupMetadata(m.chat)
@@ -6,7 +5,7 @@ let handler = async (m, { conn }) => {
   const groupDescription = groupMetadata.desc || '📜 Nessuna descrizione presente'
 
   const text =
-    `⚖️ *Info Gruppo 888*\n` +
+    `⚖️ *Info Gruppo VANTAX*\n` +
     `🟠 Nome: ${groupName}\n` +
     `🟡 Descrizione:\n${groupDescription}`
 
