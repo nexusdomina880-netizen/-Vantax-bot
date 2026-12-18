@@ -1,4 +1,3 @@
-//Plugin by The punisher, elixir & 888 staff
 
 let handler = async (m, { conn }) => {
 
