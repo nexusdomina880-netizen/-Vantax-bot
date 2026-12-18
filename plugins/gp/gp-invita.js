@@ -1,9 +1,8 @@
-//Plugin by Gab, Lucifero & 888 staff
 
 
 
 let handler = async (m, { conn, args, text, usedPrefix, command, participants }) => {
-    if (!text) throw `𝐈𝐧𝐬𝐞𝐫𝐢𝐬𝐜𝐢 𝐢𝐥 𝐧𝐮𝐦𝐞𝐫𝐨 𝐚 𝐜𝐮𝐢 𝐢𝐧𝐯𝐢𝐚𝐫𝐞 𝐥’𝐢𝐧𝐯𝐢𝐭𝐨 𝐚𝐥 𝐠𝐫𝐮𝐩𝐩𝐨\n𝐄𝐬𝐞𝐦𝐩𝐢𝐨: *${usedPrefix + command}* 393508337404`;
+    if (!text) throw `𝐈𝐧𝐬𝐞𝐫𝐢𝐬𝐜𝐢 𝐢𝐥 𝐧𝐮𝐦𝐞𝐫𝐨 𝐚 𝐜𝐮𝐢 𝐢𝐧𝐯𝐢𝐚𝐫𝐞 𝐥’𝐢𝐧𝐯𝐢𝐭𝐨 𝐚𝐥 𝐠𝐫𝐮𝐩𝐩𝐨\n𝐄𝐬𝐞𝐦𝐩𝐢𝐨: *${usedPrefix + command}* 393501989497`;
 
     let numeroPulito = text.replace(/[^0-9]/g, '');
     if (!numeroPulito) throw '𝐈𝐧𝐬𝐞𝐫𝐢𝐬𝐜𝐢 𝐧𝐮𝐦𝐞𝐫𝐢 𝐜𝐨𝐧 𝐩𝐫𝐞𝐟𝐢𝐬𝐬𝐨 𝐢𝐧𝐭𝐞𝐫𝐧𝐚𝐳𝐢𝐨𝐧𝐚𝐥𝐞';
