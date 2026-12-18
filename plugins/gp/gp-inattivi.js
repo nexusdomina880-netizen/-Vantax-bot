@@ -1,4 +1,3 @@
-//Plugin by punisher, elixir & 888 staff
 
 let handler = async (m, { conn, text, args, groupMetadata, isAdmin, isOwner }) => {
   await conn.sendPresenceUpdate('composing', m.chat)
@@ -35,11 +34,11 @@ let handler = async (m, { conn, text, args, groupMetadata, isAdmin, isOwner }) =
     }
   }
 
-  // MENU PRINCIPALE — Grafica Premium 888
+  // MENU PRINCIPALE — Grafica Premium vantax
   if (!args[0]) {
     return conn.sendMessage(m.chat, {
       text: `
-😴 *GESTIONE INATTIVI 888*
+😴 *GESTIONE INATTIVI VANTAX*
 
 Totale inattivi: *${total}/${member.length}*
 Non scrivono da più di *2 ore*.
@@ -54,7 +53,7 @@ Scegli un'azione:
     }, { quoted: m })
   }
 
-  // LISTA — Grafica Premium 888
+  // LISTA — Grafica Premium VANTAX
   if (args[0] === 'lista') {
     if (!isAdmin && !isOwner)
       return conn.reply(m.chat, '❌ Solo gli admin possono vedere la lista.', m)
@@ -79,7 +78,7 @@ ${sider.map(v => `• @${v.split('@')[0]}`).join('\n')}
     }, { quoted: m })
   }
 
-  // RIMOZIONE — Grafica Premium 888
+  // RIMOZIONE — Grafica Premium VANTAX
   if (args[0] === 'rimuovi') {
     if (!isAdmin && !isOwner)
       return conn.reply(m.chat, '❌ Solo gli admin possono rimuovere gli inattivi.', m)
@@ -101,7 +100,7 @@ Vuoi rimuovere *${total} utenti* inattivi?
     }, { quoted: m })
   }
 
-  // CONFERMA — Grafica Premium 888
+  // CONFERMA — Grafica Premium VANTAX
   if (args[0] === 'conferma') {
     if (!isAdmin && !isOwner)
       return conn.reply(m.chat, '❌ Solo gli admin possono rimuovere gli inattivi.', m)
