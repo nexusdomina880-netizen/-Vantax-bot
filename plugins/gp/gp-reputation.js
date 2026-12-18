@@ -1,4 +1,3 @@
-// Plugin by elixir, punisher & 888 staff
 
 const TIERS = [
   { min: 200, name: 'Leggenda', badge: '\u{1F451}' },
