@@ -1,4 +1,4 @@
-// Plugin by Elixir & 888 staff
+
 import fs from 'fs'
 
 const stopWords = new Set([
