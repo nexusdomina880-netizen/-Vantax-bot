@@ -1,4 +1,3 @@
-// Plugin by elixir, punisher & 888 staff
 
 import fs from 'fs';
 import path from 'path';
@@ -23,7 +22,7 @@ const handler = async (m, { conn }) => {
       const rootDir = process.cwd();
       const ignoreList = [
         'node_modules',
-        '888BotSession',
+        'VANTAXBotSession',
         '.git',
         '.env',
         '.gitignore',
