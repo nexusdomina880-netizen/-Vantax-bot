@@ -1,4 +1,3 @@
-//Plugin by Elixir, Punisher & 888 staff
 const getAfkState = () => {
   global.afkState = global.afkState || {}
   return global.afkState
@@ -45,8 +44,8 @@ Scegli dove attivare la modalità:
 📍 *Questo gruppo*
 🌍 *Tutti i gruppi*
 
-888 • AFK Module`,
-      footer: '888',
+VANTAX • AFK Module`,
+      footer: 'VANTAX',
       buttons: [
         { buttonId: '.afk_scope group', buttonText: { displayText: '📍 Su questo gruppo' }, type: 1 },
         { buttonId: '.afk_scope all', buttonText: { displayText: '🌍 Su tutti i gruppi' }, type: 1 }
@@ -77,7 +76,7 @@ Scegli dove attivare la modalità:
 🔕 Non verrai incluso negli hidetag.
 😴 Buon riposo ${formatMention(m.sender)}.
 
-888 • AFK Engine`,
+VANTAX • AFK Engine`,
       mentions: [m.sender]
     }, { quoted: m })
   }
@@ -105,7 +104,7 @@ handler.before = async (m, { conn }) => {
 
 Spero tu abbia ricaricato le energie ⚡
 
-888 • AFK Recovery`,
+VANTAX • AFK Recovery`,
       mentions: [m.sender]
     }, { quoted: m }).catch(() => {})
     return false
