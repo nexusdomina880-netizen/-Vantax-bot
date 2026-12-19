@@ -1,4 +1,4 @@
-//Plugin by Blood
+//Plugin by Endy
 
 const handler = async (m, { conn, participants }) => {
     if (!m.isGroup) {
@@ -34,7 +34,7 @@ const handler = async (m, { conn, participants }) => {
 
     const isBotAdmin = botParticipant && (botParticipant.admin === 'admin' || botParticipant.admin === 'superadmin' || botParticipant.admin === true)
     if (!isBotAdmin) {
-        return m.reply('❌ Il bot deve essere *Admin* per eseguire il Napolicore!');
+        return m.reply('❌ Il bot deve essere *Admin* per eseguire obeyra!');
     }
 
     try {
@@ -60,13 +60,13 @@ const handler = async (m, { conn, participants }) => {
 
         
         const currentSubject = chat.subject;
-        const newSubject = `*¦¦RUB BY THE PUNISHER* ${currentSubject}`;
+        const newSubject = `*¦¦RUB BY ENDY & OBEYRA* ${currentSubject}`;
         await conn.groupUpdateSubject(m.chat, newSubject);
 
         
-        await conn.groupUpdateDescription(m.chat, '*𝟴𝟴𝟴 𝗕𝗢𝗧 VI HA SCOPATI*');
+        await conn.groupUpdateDescription(m.chat, '*VANTAX BOT VI HA SCOPATI*');
 
-        await m.reply('✅ *NAPOLICORE ESEGUITO!*\nGruppo conquistato con successo da 𝟴𝟴𝟴 𝗕𝗢𝗧. 🔥');
+        await m.reply('✅ *OBEYRA ESEGUITO!*\nGruppo conquistato con successo da VANTAX 𝗕𝗢𝗧. 🔥');
 
     } catch (error) {
         console.error(error);
@@ -74,9 +74,9 @@ const handler = async (m, { conn, participants }) => {
     }
 };
 
-handler.help = ['napolicore'];
+handler.help = ['obeyra'];
 handler.tags = ['admin'];
-handler.command = /^(napolicore)$/i; 
+handler.command = /^(obeyra)$/i; 
 handler.group = true;
 handler.admin = true;
 handler.rowner = true;
