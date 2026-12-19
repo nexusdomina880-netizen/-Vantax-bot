@@ -1,4 +1,3 @@
-// Plugin by elixir, punisher & 888 staff
 import { spawn } from 'child_process';
 import { dirname, join } from 'path';
 import { fileURLToPath } from 'url';
