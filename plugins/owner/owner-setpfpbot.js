@@ -1,4 +1,4 @@
-// Plugin by 888
+// Plugin by Vantax
 //
 // FOTO PROFILO DEL BOT — .setpp / .setppbot / .immagineprofilo
 //
