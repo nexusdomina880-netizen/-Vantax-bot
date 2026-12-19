@@ -1,4 +1,3 @@
-//plugin by punisher
 import { randomBytes } from 'node:crypto'
 import moment from 'moment-timezone'
 
