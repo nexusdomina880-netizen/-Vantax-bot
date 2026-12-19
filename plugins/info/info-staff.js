@@ -1,4 +1,3 @@
-// Plugin by Elixir & 888 staff
 import fetch from 'node-fetch'
 import fs from 'fs'
 import path, { join } from 'path'
