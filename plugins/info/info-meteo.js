@@ -1,4 +1,3 @@
-// Plugin by Elixir & 888 staff
 
 let handler = async (m, { conn, text, usedPrefix, command }) => {
   if (!text) return m.reply(`⚠️ *Uso corretto:* ${usedPrefix + command} *[città]*\n\nEsempi:\n• ${usedPrefix + command} Roma\n• ${usedPrefix + command} Milano`)
