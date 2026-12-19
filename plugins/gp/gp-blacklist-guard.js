@@ -1,4 +1,3 @@
-// Plugin by elixir & punisher
 import { isBlacklisted, getBlacklist } from '../../lib/blacklist.js'
 
 export async function before(m, { conn }) {
