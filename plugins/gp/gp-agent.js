@@ -1,5 +1,5 @@
 let handler = async (m, { conn, text, usedPrefix, command }) => {
-    if (!text) return m.reply(`🤖 Ciao! Sono l'agente avanzato di 888-BOT.\nChiedimi qualcosa, ad esempio:\nusedPrefix{command} generami un report di vendita`);
+    if (!text) return m.reply(`🤖 Ciao! Sono l'agente avanzato di VANTAX-BOT.\nChiedimi qualcosa, ad esempio:\nusedPrefix{command} generami un report di vendita`);
 
     await conn.sendPresenceUpdate('composing', m.chat);
 
@@ -7,7 +7,7 @@ let handler = async (m, { conn, text, usedPrefix, command }) => {
         await conn.sendRichMessage(m.chat, [
             { 
                 messageType: 2, 
-                messageText: `🤖 *AGENTE AI RICCO | 888-BOT*\n\nHo elaborato la tua richiesta:\n"\${text}"` 
+                messageText: `🤖 *AGENTE AI VART | VANTAX-BOT*\n\nHo elaborato la tua richiesta:\n"\${text}"` 
             },
             {
                 messageType: 5,
@@ -30,8 +30,8 @@ let handler = async (m, { conn, text, usedPrefix, command }) => {
     }
 };
 
-handler.help = ['ai <prompt>', '888ai <prompt>', 'agent <prompt>'];
+handler.help = ['ai <prompt>', 'vantaxai <prompt>', 'agent <prompt>'];
 handler.tags = ['ai'];
-handler.command = ["ai", "888ai", "agent"];
+handler.command = ["ai", "vxai", "agent"];
 
 export default handler;
