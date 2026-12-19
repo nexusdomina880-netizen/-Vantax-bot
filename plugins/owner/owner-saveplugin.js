@@ -1,4 +1,3 @@
-//Plugin by Gab, Lucifero & 888 staff
 
 import fs from 'fs'
 import { join } from 'path'
