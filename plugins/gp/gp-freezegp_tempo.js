@@ -1,4 +1,3 @@
-//Plugin by Elixir, Punisher & 888 staff
 
 let freezeTimers = global.freezeTimers || (global.freezeTimers = {})
 
