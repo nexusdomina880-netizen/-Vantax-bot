@@ -1,4 +1,3 @@
-//Plugin by Gab, Lucifero & 888 staff
 
 let handler = async (m) => {
   let user = global.db.data.users[m.sender]
