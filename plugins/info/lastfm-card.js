@@ -1,4 +1,3 @@
-//Plugin by Elixir
 
 /**
  * lastfm-card.js
