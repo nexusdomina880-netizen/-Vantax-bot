@@ -23,7 +23,7 @@ let handler = async (m, { conn }) => {
       vcard: `BEGIN:VCARD\n`
         + `VERSION:3.0\n`
         + `FN:${displayName}\n`
-        + `ORG:𝟴𝟴𝟴 𝗕𝗢𝗧;\n`
+        + `ORG:VANTAX 𝗕𝗢𝗧;\n`
         + `TEL;type=CELL;type=VOICE;waid=${cleanNumber}:+${cleanNumber}\n`
         + `END:VCARD`
     };
