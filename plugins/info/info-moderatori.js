@@ -1,4 +1,3 @@
-// Plugin by elixir, punisher & 888 staff
 import {
   ROLES,
   LIMITS,
@@ -105,7 +104,7 @@ export async function buildModsPanel({
     return resolved ? mentionLabel(resolved) : '@utente'
   }
 
-  let text = `🛡️ *PANNELLO MODERATORI 888*\n`
+  let text = `🛡️ *PANNELLO MODERATORI VANTAX*\n`
   text += `🏠 *Gruppo:* ${subject}\n`
   text += `👥 *Membri:* ${list.length || '—'}\n`
   text += `━━━━━━━━━━━━━━━━━━━━━━\n`
@@ -162,7 +161,7 @@ export async function buildModsPanel({
   return {
     text,
     mentions,
-    footer: '𝟴𝟴𝟴 BOT • Moderazione',
+    footer: 'VANTAX BOT • Moderazione',
     interactiveButtons
   }
 }
