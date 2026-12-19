@@ -9,19 +9,18 @@ let handler = async (m, { conn }) => {
   const plugins = Object.keys(global.plugins || {}).length
 
   const txt =
-`⚡ *888 BOT — Sistema Ufficiale*
+`⚡ *VANTAX BOT — Sistema Ufficiale*
 Benvenuto nel pannello principale.
 
 ✨ *Pannello Informazioni 888* ✨
 
 👑 *Creatori:*
-• https://wa.me/393297014539
-• https://wa.me/79524931364
+• https://wa.me/393501989496
 
-🤖 *Nome Bot:* 888 BOT
+🤖 *Nome Bot:* VANTAX BOT
 📦 *Versione:* 1.5
-🌐 *Sito:* https://888bot.netlify.app
-💻 *Repository:* https://github.com/artyompennini-a11y/888-BOT
+🌐 *Sito:* in fase di sviluppo 
+💻 *Repository:* https://github.com/nexusdomina880-netizen/-Vantax-bot
 
 📡 *Stato:* Online
 👥 *Gruppi:* ${gruppi}
