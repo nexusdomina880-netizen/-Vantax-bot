@@ -1,4 +1,4 @@
-// Plugin by elixir & Axtral_WiZaRd
+// Plugin by Endy
 import fs from 'fs'
 import path from 'path'
 
