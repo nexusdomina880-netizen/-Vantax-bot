@@ -1,4 +1,3 @@
-//Plugin by Gab, Lucifero & 888 staff
 
 
 
@@ -6,8 +5,8 @@ let handler = async (m, { conn, args, command }) => {
 
     const fake = {
     contextInfo: { externalAdReply :{ mediaUrl: null, mediaType: 1,
-    title: '𝟴𝟴𝟴 𝗕𝗢𝗧',
-    body: '𝐞𝐧𝐭𝐫𝐚 𝐧𝐞𝐥 𝐜𝐚𝐧𝐚𝐥𝐞 𝐝𝐢 𝟴𝟴𝟴 𝗕𝗢𝗧!',         
+    title: 'VANTAX BOT',
+    body: '𝐞𝐧𝐭𝐫𝐚 𝐧𝐞𝐥 𝐜𝐚𝐧𝐚𝐥𝐞 𝐝𝐢 VANTAX BOT!',         
     previewType: 0, thumbnail: fs.readFileSync("./icone/benvenuto.png"),
     sourceUrl: 'https://whatsapp.com/channel/0029Vb7ptH62UPBKFFgByc3C'
         }
