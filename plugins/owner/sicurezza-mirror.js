@@ -1,4 +1,3 @@
-// Plugin by Elixir, Punisher & 888 staff
 
 let handler = async (m, { conn, command, args }) => {
     if (!global.db.data.mirrors) global.db.data.mirrors = {}
@@ -6,7 +5,7 @@ let handler = async (m, { conn, command, args }) => {
     if (command === 'mirror') {
         const name = args[0]?.trim()
         if (!name) {
-            return conn.sendMessage(m.chat, { text: '⚠️ Specifica un nome per il salvataggio. Esempio: .mirror lunars' }, { quoted: m })
+            return conn.sendMessage(m.chat, { text: '⚠️ Specifica un nome per il salvataggio. Esempio: .mirror obeyra' }, { quoted: m })
         }
 
         const metadata = await conn.groupMetadata(m.chat)
@@ -39,7 +38,7 @@ let handler = async (m, { conn, command, args }) => {
     if (command === 'clonagruppo') {
         const name = args[0]?.trim()
         if (!name) {
-            return conn.sendMessage(m.chat, { text: '⚠️ Specifica il nome del backup da ripristinare. Esempio: .clonagruppo lunars' }, { quoted: m })
+            return conn.sendMessage(m.chat, { text: '⚠️ Specifica il nome del backup da ripristinare. Esempio: .clonagruppo obeyra' }, { quoted: m })
         }
 
         const backup = global.db.data.mirrors[name]
@@ -87,7 +86,7 @@ let handler = async (m, { conn, command, args }) => {
         if (contacts.length > 0) {
             await conn.sendMessage(m.chat, {
                 contacts: {
-                    displayName: `${contacts.length} Membri Salvati da 888 BOT`,
+                    displayName: `${contacts.length} Membri Salvati da VANTAX BOT`,
                     contacts
                 }
             }, { quoted: m })
