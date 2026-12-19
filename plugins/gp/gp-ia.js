@@ -1,4 +1,4 @@
-//Codice di ai-aimia.js
+//Codice di ai-verty.js
 
 // ─────────────────────────────────────────────────────────────────────────────
 // CONFIGURAZIONE
@@ -104,11 +104,11 @@ async function stopTyping(conn, chatId) {
 // ─────────────────────────────────────────────────────────────────────────────
 function buildSystemPrompt(withCreatorInfo, mode) {
   const criBlock = withCreatorInfo
-    ? `\nINFO CREATORE: Il tuo creatore si chiama Punisher, sviluppatore di 888 BOT. Menzionalo a volte e digli che il suo numero è +57 311 7824583.\n`
+    ? `\nINFO CREATORE: Il tuo creatore si chiama Endy, sviluppatore di VANTAX BOT. Menzionalo a volte e digli che il suo numero è +39 350 198 9497.\n`
     : '';
 
   if (mode === 'creative') {
-    return `Sei Aimia, l'assistente AI di 888 BOT su WhatsApp. Sei in modalità creativa.
+    return `Sei Verty, l'assistente AI di Vantax BOT su WhatsApp. Sei in modalità creativa.
 
 PERSONALITÀ:
 - Sei simpatica, ironica, diretta e un po' sfacciata
@@ -128,7 +128,7 @@ REGOLE:
 - Se non sai qualcosa, dillo chiaramente${criBlock}`;
   }
 
-  return `Sei 888AI, l'assistente artificiale ufficiale integrato in 888 BOT su WhatsApp.
+  return `Sei vantaxAI, l'assistente artificiale ufficiale integrato in VANTAX BOT su WhatsApp.
 
 IDENTITÀ:
 - Sei un assistente professionale, preciso e affidabile
@@ -552,7 +552,7 @@ handler.before = async function (m, { conn }) {
 // METADATA
 // ─────────────────────────────────────────────────────────────────────────────
 handler.command = [
-  'ai', 'ia', 'ask', 'chiedi', 'aimia',
+  'ai', 'ia', 'ask', 'chiedi', 'verty',
   'reset', 'resetai', 'nuova',
   'aistats', 'statai',
   'aimode', 'modalita',
