@@ -63,7 +63,7 @@ const inviaStaff = async (conn, chat, staffData, quoted) => {
     return conn.sendMessage(chat, { text: '❌ Nessun membro dello staff trovato.' }, { quoted })
   }
 
-  const testo = `⚡ *TEAM 888*\n\n${
+  const testo = `⚡ *TEAM VANTAX*\n\n${
     staffData.map(formattaMembro).join('\n\n━━━━━━━━━━━━━━━━━━\n\n')
   }`
 
