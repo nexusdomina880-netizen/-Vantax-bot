@@ -1,4 +1,3 @@
-// Plugin by Elixir & 888 staff
 
 let handler = async (m, { conn, text, usedPrefix, command }) => {
   await m.reply('📰 *Recupero le ultime notizie...*')
