@@ -1,4 +1,3 @@
-//Plugin by Elixir, Punisher & 888 staff
 
 const handler = async (m, { conn, groupMetadata }) => {
   if (!m.isGroup) return await conn.sendMessage(m.chat, { text: 'Questo comando funziona solo nei gruppi.' })
