@@ -36,7 +36,7 @@ let handler = async (m, { conn }) => {
   const memMB = (mem.rss / 1024 / 1024).toFixed(1)
 
   const text = `
-📊 *STATISTICHE GLOBALI 888*
+📊 *STATISTICHE GLOBALI VANTAX*
 Resoconto generale del sistema
 
 📈 *Diagnostica Core*
