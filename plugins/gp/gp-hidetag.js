@@ -1,4 +1,3 @@
-// Plugin by elixir, punisher & 888 staff
 import { ROLES, resolveRole, canUse, logModAction } from '../../lib/moderation.js'
 import { isAfk, isParticipantAfk } from '../../lib/afk.js'
 
