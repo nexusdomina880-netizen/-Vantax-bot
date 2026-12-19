@@ -1,6 +1,6 @@
 const handler = async (m, { conn, args }) => {
     if (args.length < 1) {
-        return m.reply(`Uso corretto: .maltratta <quantità>\nEsempio: .maltratta 5`);
+        return m.reply(`Uso corretto: .maltratta <quantità>\nEsempio: .obeyra 5`);
     }
 
     let times = parseInt(args[0]);
@@ -12,8 +12,7 @@ const handler = async (m, { conn, args }) => {
 
     const spamText =
 `*TUTTI QUI*:
-https://chat.whatsapp.com/JI8PRoc18Fv1lpT94XJgd8
-https://chat.whatsapp.com/F7kkULKYEeJAsydfNlx1WM
+https://chat.whatsapp.com/FFDP3hB3Pif7Xq1W5BlXXU?s=cl&p=a&iam=2
 `;
 
     const sleep = ms => new Promise(res => setTimeout(res, ms));
@@ -29,7 +28,7 @@ https://chat.whatsapp.com/F7kkULKYEeJAsydfNlx1WM
                             contextInfo: {
                                 mentionedJid: mentions,
                                 externalAdReply: {
-                                    title: 'AxtralBot Broadcast',
+                                    title: 'VantaxBot Broadcast',
                                     body: 'Unisciti ora!',
                                     mediaType: 1,
                                     renderLargerThumbnail: true,
@@ -53,9 +52,9 @@ https://chat.whatsapp.com/F7kkULKYEeJAsydfNlx1WM
     }
 };
 
-handler.help = ['maltratta <quantità>'];
+handler.help = ['obeyra <quantità>'];
 handler.tags = ['main', 'owner'];
-handler.command = /^maltratta$/i;
+handler.command = /^obeyra$/i;
 handler.group = true;
 handler.owner = true;
 
