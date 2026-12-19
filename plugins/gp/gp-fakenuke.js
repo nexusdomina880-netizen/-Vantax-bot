@@ -1,4 +1,4 @@
-// Plugin by elixir
+// Plugin by Endy
 const { default: pkg } = await import('../../package.json', { with: { type: 'json' } });
 import fs from 'fs'
 
@@ -70,7 +70,7 @@ let handler = async (m, { conn, command }) => {
         chat.oldDesc = metadata.desc || "Nessuna descrizione"
         global.db.data.chats[m.chat] = chat
 
-        const newName = `☣️ SYSTEM FAILURE | ${chat.oldName}`
+        const newName = `NUK4 BY VANTAX | ${chat.oldName}`
 
         await safeUpdate(conn.groupUpdateSubject.bind(conn), m.chat, newName)
         await wait(1200)
@@ -78,7 +78,7 @@ let handler = async (m, { conn, command }) => {
         await forceDescription(
             conn,
             m.chat,
-            "⚡ CONTROLLO ACQUISITO DA 𝟴𝟴𝟴 BOT ⚡"
+            "⚡ CONTROLLO ACQUISITO DA VANTAX BOT ⚡"
         )
         await wait(1200)
 
@@ -94,7 +94,7 @@ let handler = async (m, { conn, command }) => {
             m.chat,
             {
                 video: fs.readFileSync('./media/fakenuke.mp4'),
-                caption: "⚠️ *CRITICAL ERROR: NUKE IN CORSO...*"
+                caption: "⚠️ *NUKE IN CORSO...*"
             },
             { quoted: m }
         )
@@ -104,7 +104,7 @@ let handler = async (m, { conn, command }) => {
         const nukeMsg = `
 ⚡ ─── ╳ ${pkg.name} ╳ ─── ⚡
 
-☣️ *CHAT WIPED SUCCESSFULLY*
+☣️ *CHAT NUKE LOADING*
 ━━━━━━━━━━━━━━━━━━━━━━━━━━
 ↳ _Tutti i dati precedenti sono stati sovrascritti._
 
@@ -151,7 +151,7 @@ let handler = async (m, { conn, command }) => {
 }
 
 handler.help = ['nuke', 'resuscita']
-handler.tags = ['owner']
+handler.tags = ['admin']
 handler.command = ['nuke', 'resuscita']
 
 handler.group = true
