@@ -1,4 +1,3 @@
-// Plugin by Elixir, Punisher & 888 staff
 
 let handler = async (m, { conn }) => {
   let botGroups = await conn.groupFetchAllParticipating().catch(() => ({}));
