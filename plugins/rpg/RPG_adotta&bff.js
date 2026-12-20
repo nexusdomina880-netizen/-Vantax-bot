@@ -62,7 +62,7 @@ const waitButton = (conn, chatId, target, time = 60000) => {
 }
 
 // ───────────────────────────────
-// 👶 ADOZIONE — 888
+// 👶 ADOZIONE — VANTAX
 // ───────────────────────────────
 const adottaHandler = async (m, { conn }) => {
   const users = global.db.data.users
@@ -142,7 +142,7 @@ Nessuna risposta ricevuta.
 }
 
 // ───────────────────────────────
-// 🤝 MIGLIORE AMICO — 888
+// 🤝 MIGLIORE AMICO — VANTAX
 // ───────────────────────────────
 const miglioreamicoHandler = async (m, { conn }) => {
   const users = global.db.data.users
@@ -224,7 +224,7 @@ Nessuna risposta ricevuta.
 }
 
 // ───────────────────────────────
-// ❌ RIMOZIONE FIGLIO — 888
+// ❌ RIMOZIONE FIGLIO — VANTAX
 // ───────────────────────────────
 const togliAdottaHandler = async (m, { conn }) => {
   const users = global.db.data.users
@@ -257,7 +257,7 @@ Non risulta adottato da te.
 }
 
 // ───────────────────────────────
-// 💔 RIMOZIONE MIGLIORE AMICO — 888
+// 💔 RIMOZIONE MIGLIORE AMICO — VANTAX
 // ───────────────────────────────
 const togliMiglioreamicoHandler = async (m, { conn }) => {
   const users = global.db.data.users
@@ -284,7 +284,7 @@ Non hai un migliore amico.
 }
 
 // ───────────────────────────────
-// 🔥 HANDLER PRINCIPALE — 888
+// 🔥 HANDLER PRINCIPALE — VANTAX
 // ───────────────────────────────
 let handler = async (m, { conn, command }) => {
   if (command === 'adotta') return adottaHandler(m, { conn })
