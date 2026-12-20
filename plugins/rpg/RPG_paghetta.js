@@ -12,7 +12,7 @@ let handler = async (m, { conn }) => {
     },
     message: {
       contactMessage: {
-        displayName: 'PAGHETTA 888',
+        displayName: 'PAGHETTA VANTAX',
         vcard: `BEGIN:VCARD\nVERSION:3.0\nN:Sy;Bot;;;\nFN:y\nitem1.TEL;waid=${m.sender.split('@')[0]}:${m.sender.split('@')[0]}\nitem1.X-ABLabel:Ponsel\nEND:VCARD`
       }
     },
@@ -22,7 +22,7 @@ let handler = async (m, { conn }) => {
   let now = Date.now();
   let timePassed = now - user.lastclaim;
 
-  // ⏳ COOLDOWN — 888
+  // ⏳ COOLDOWN — VANTAX
   if (timePassed < 24 * 60 * 60 * 1000) {
     let remaining = 24 * 60 * 60 * 1000 - timePassed;
     let t = msToTime(remaining);
@@ -34,13 +34,13 @@ let handler = async (m, { conn }) => {
 Puoi reclamare di nuovo tra:
 *${t}*
 
-Sistema Paghetta 888
+Sistema Paghetta Vantax
 `.trim(),
       fkontak
     );
   }
 
-  // 💸 ACCREDITO — 888
+  // 💸 ACCREDITO — VANTAX
   let amount = 1000;
   user.bank += amount;
   user.lastclaim = now;
@@ -49,10 +49,10 @@ Sistema Paghetta 888
     m.chat,
     `
 💸 *Paghetta ricevuta*
-Hai guadagnato *${amount} 888COIN*.
+Hai guadagnato *${amount} VXCOIN*.
 Sono stati depositati direttamente in banca.
 
-🏦 Saldo banca: *${user.bank} 888COIN*
+🏦 Saldo banca: *${user.bank} VXCOIN*
 `.trim(),
     fkontak
   );
