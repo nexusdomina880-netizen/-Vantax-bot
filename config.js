@@ -1,4 +1,3 @@
-// Config by elixir, punisher & 888 staff
 import { watchFile, unwatchFile } from 'fs'
 import { fileURLToPath, pathToFileURL } from 'url'
 import chalk from 'chalk'
@@ -33,7 +32,7 @@ let ownerData = [
 // ---- Owner LID ----
 
   ['97577580412', 'mortex lid', true],
-  ['393501989597', 'endy lid', true]
+  ['393501989497', 'endy lid', true]
 
 ];
 
