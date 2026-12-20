@@ -1,4 +1,3 @@
-// Plugin by Elixir, Punisher & 888 staff
 import { execSync } from 'child_process'
 import path from 'path'
 
