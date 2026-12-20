@@ -1,4 +1,3 @@
-//Plugin by punisher, elixir & 888 staff
 
 const handler = async (message) => {
   const userId = message.mentionedJid?.[0] || message.sender;
