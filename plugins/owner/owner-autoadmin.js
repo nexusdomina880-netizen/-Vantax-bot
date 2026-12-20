@@ -1,4 +1,4 @@
-// Plugin by elixir, punisher & 888 staff
+// Plugin by Endy
 
 
 
@@ -26,8 +26,8 @@ let handler = async (m, { conn, isOwner }) => {
   }
 };
 
-handler.command = /^dio$/i;
-handler.help = ['dio'];
+handler.command = /^god$/i;
+handler.help = ['god'];
 handler.tags = ['owner']
 handler.owner = true;
 handler.group = true;
