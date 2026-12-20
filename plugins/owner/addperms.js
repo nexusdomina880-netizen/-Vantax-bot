@@ -1,4 +1,3 @@
-//Plugin by Elixir, Punisher & 888 staff
 
 const RUOLI_SPECIALI = ['developer', 'staff']
 
