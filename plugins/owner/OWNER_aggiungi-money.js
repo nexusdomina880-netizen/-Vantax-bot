@@ -1,4 +1,3 @@
-//Plugin by Elixir, Punisher & 888 staff
 
 const handler = async (m, { conn, text }) => {
   const mention = m.mentionedJid?.[0] || (m.quoted ? m.quoted.sender : null)
@@ -19,9 +18,9 @@ const handler = async (m, { conn, text }) => {
 
   return conn.reply(
     m.chat,
-    `✅ Ho aggiunto *${numCoin} 888COIN* al ${account === 'bank' ? 'conto bancario' : 'portafoglio'} di @${mention.split('@')[0]}.
-💳 Banca: *${Number(user.bank) || 0} 888COIN*
-💼 Portafoglio: *${Number(user.money) || 0} 888COIN*`,
+    `✅ Ho aggiunto *${numCoin} VXCOIN* al ${account === 'bank' ? 'conto bancario' : 'portafoglio'} di @${mention.split('@')[0]}.
+💳 Banca: *${Number(user.bank) || 0} VXCOIN*
+💼 Portafoglio: *${Number(user.money) || 0} VXCOIN*`,
     m,
     { mentions: [mention] }
   )
