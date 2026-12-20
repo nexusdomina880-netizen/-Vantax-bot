@@ -1,4 +1,3 @@
-// Plugin by elixir, punisher & 888 staff
 // Canvas sostituito con Browserless (HTML screenshot) + fallback Jimp
 import Jimp from 'jimp'
 import { screenshot, browserlessAvailable } from '../../lib/browserless.js'
@@ -31,11 +30,11 @@ function buildCardHtml({ userName, bank, wallet, stolen, cardNumber, iban, bgUri
   return `<!DOCTYPE html><html><head><meta charset="utf-8"><style>*{margin:0;padding:0;box-sizing:border-box}html,body{width:${W}px;height:${H}px;overflow:hidden;font-family:sans-serif}.bg{position:absolute;inset:0;background:url('${bgUri}') center/cover no-repeat}</style></head><body><div class="bg"></div>
 ${T(userName, 560, 255, '500 44px sans-serif', GLDL)}
 ${T('IN BANCA', 620, 360, '400 40px sans-serif', GOLD)}
-${T('888COIN ' + n(bank), 620, 388, '700 30px sans-serif', WHITE)}
+${T('VXCOIN ' + n(bank), 620, 388, '700 30px sans-serif', WHITE)}
 ${T('PORTAFOGLIO', 620, 442, '400 40px sans-serif', GOLD)}
-${T('888COIN ' + n(wallet), 620, 470, '700 30px sans-serif', WHITE)}
+${T('VXCOIN ' + n(wallet), 620, 470, '700 30px sans-serif', WHITE)}
 ${T('TOTALE RUBATO', 620, 524, '400 40px sans-serif', RED)}
-${T('888COIN ' + n(stolen), 620, 548, '700 30px sans-serif', RED)}
+${T('VXCOIN ' + n(stolen), 620, 548, '700 30px sans-serif', RED)}
 ${T(cardNumber, 400, 810, '700 27px monospace', WHITE)}
 ${T(iban, 400, 852, '400 25px monospace', GLDL)}
 </body></html>`
@@ -48,11 +47,11 @@ async function renderCardJimp({ userName, bank, wallet, stolen, cardNumber, iban
   const n = (v) => Number(v || 0).toLocaleString('it-IT')
   bg.print(white, 560, 220, String(userName).slice(0, 24))
   bg.print(gold, 620, 320, 'IN BANCA')
-  bg.print(white16, 620, 350, '888COIN ' + n(bank))
+  bg.print(white16, 620, 350, 'VXCOIN ' + n(bank))
   bg.print(gold, 620, 400, 'PORTAFOGLIO')
-  bg.print(white16, 620, 430, '888COIN ' + n(wallet))
+  bg.print(white16, 620, 430, 'VXCOIN ' + n(wallet))
   bg.print(gold, 620, 480, 'TOTALE RUBATO')
-  bg.print(white16, 620, 510, '888COIN ' + n(stolen))
+  bg.print(white16, 620, 510, 'VXCOIN ' + n(stolen))
   bg.print(white, 400, 780, String(cardNumber))
   bg.print(white16, 400, 825, String(iban))
   return bg.getBufferAsync(Jimp.MIME_JPEG)
@@ -139,7 +138,7 @@ const handler = async (m, { conn, args }) => {
     __dirname,
     '..',
     'icone',
-    '888bank.jpg'
+    'VXbank.jpg'
   )
 
   if (!fs.existsSync(cardImgPath)) {
@@ -149,10 +148,10 @@ const handler = async (m, { conn, args }) => {
 `💳 *PORTAFOGLIO*
 
 👤 @${who.split('@')[0]}
-🏦 Banca: ${bank} 888COIN
-👛 Tasca: ${money} 888COIN
-💰 Totale: ${total.toLocaleString('it-IT')} 888COIN
-🥷 Rubato: ${stolen} 888COIN
+🏦 Banca: ${bank} VXCOIN
+👛 Tasca: ${money} VXCOIN
+💰 Totale: ${total.toLocaleString('it-IT')} VXCOIN
+🥷 Rubato: ${stolen} VXCOIN
 💳 Carta: ${user.card}
 🏦 IBAN: ${iban}`,
       m
