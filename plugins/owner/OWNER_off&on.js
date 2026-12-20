@@ -1,4 +1,3 @@
-//Plugin by punisher, elixir & 888 staff
 
 let handler = async (m, { text, command }) => {
   const cmd = command?.toLowerCase()
