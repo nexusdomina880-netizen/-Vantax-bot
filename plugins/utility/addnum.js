@@ -1,4 +1,3 @@
-//Plugin by Elixir & 888 staff
 
 const handler = async (m, { conn, text, usedPrefix, command }) => {
   const args = text?.trim().split(/\s+/)
