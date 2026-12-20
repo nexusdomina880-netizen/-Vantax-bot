@@ -1,4 +1,3 @@
-//Plugin by punisher, elixir & 888 staff
 
 import { join } from 'path'
 import { unlinkSync, existsSync, readdirSync } from 'fs'
