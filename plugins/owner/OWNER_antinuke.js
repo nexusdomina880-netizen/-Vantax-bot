@@ -72,7 +72,7 @@ const processAntinuke = async ({ conn, chat, actor, targets = [], action, isBotA
 
   if ([28, 29, 30].includes(action) && targets.some(targetJid => sameJid(conn, targetJid, botJid))) {
     await conn.sendMessage(chat, {
-      text: `🛡️ *PROTEZIONE BOT ATTIVA*\n━━━━━━━━━━━━━━━━━━━━\n⚠️ Tentativo di modificare i permessi del bot rilevato.\n❌ Azione bloccata.\n━━━━━━━━━━━━━━━━━━━━\n🔐 *888 SECURITY SYSTEM*`
+      text: `🛡️ *PROTEZIONE BOT ATTIVA*\n━━━━━━━━━━━━━━━━━━━━\n⚠️ Tentativo di modificare i permessi del bot rilevato.\n❌ Azione bloccata.\n━━━━━━━━━━━━━━━━━━━━\n🔐 *VANTAX SECURITY SYSTEM*`
     });
     return;
   }
@@ -150,17 +150,17 @@ const processAntinuke = async ({ conn, chat, actor, targets = [], action, isBotA
   }
 
   const actionLabel = STUB_TYPES[action] || 'ATTIVITÀ SOSPETTA';
-  const message = `⚠️ *ATTIVITÀ SOSPETTA RILEVATA*\n━━━━━━━━━━━━━━━━━━━━\n👤 *Autore:* @${sender.split('@')[0]}\n🚖 *Azione:* ${actionLabel}\n⚡ *Stato:* INTERVENTO IMMEDIATO\n━━━━━━━━━━━━━━━━━━━━\n📉 Admin colpevole degradato\n🔒 Gruppo impostato in sola lettura\n🔁 Eventuali promozioni annullate\n━━━━━━━━━━━━━━━━━━━━\n🔐 *888 SECURITY SYSTEM*`;
+  const message = `⚠️ *ATTIVITÀ SOSPETTA RILEVATA*\n━━━━━━━━━━━━━━━━━━━━\n👤 *Autore:* @${sender.split('@')[0]}\n🚖 *Azione:* ${actionLabel}\n⚡ *Stato:* INTERVENTO IMMEDIATO\n━━━━━━━━━━━━━━━━━━━━\n📉 Admin colpevole degradato\n🔒 Gruppo impostato in sola lettura\n🔁 Eventuali promozioni annullate\n━━━━━━━━━━━━━━━━━━━━\n🔐 *VANTAX SECURITY SYSTEM*`;
 
   await conn.sendMessage(chat, {
     text: message,
     contextInfo: {
       mentionedJid: [sender, ...botOwners].filter(Boolean),
       externalAdReply: {
-        title: '🛡️ 888 ANTINUKE',
+        title: '🛡️ VANTAX ANTINUKE',
         body: 'Protocollo di Emergenza Attivo',
         thumbnailUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Portrait_Placeholder.png/240px-Portrait_Placeholder.png',
-        sourceUrl: '888_ANTINUKE',
+        sourceUrl: 'VX_ANTINUKE',
         mediaType: 1,
         renderLargerThumbnail: true
       }
