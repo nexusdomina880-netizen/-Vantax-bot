@@ -1,4 +1,3 @@
-// Plugin by elixir & punisher
 import { getBlacklist, addBlacklist, removeBlacklist } from '../../lib/blacklist.js'
 
 const normalizeTarget = (v = '') => {
