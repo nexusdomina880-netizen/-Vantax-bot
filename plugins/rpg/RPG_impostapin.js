@@ -1,4 +1,3 @@
-//Plugin by Gab, Lucifero & 888 staff
 
 let handler = async (m, { args }) => {
   let users = global.db.data.users
