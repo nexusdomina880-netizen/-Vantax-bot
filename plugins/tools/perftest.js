@@ -1,4 +1,3 @@
-// Plugin by elixir, punisher & 888 staff
 import { performance } from 'perf_hooks'
 
 const records = []
@@ -43,7 +42,7 @@ const handler = async (m, { conn, usedPrefix, command, args }) => {
 
   if (!records.length) {
     return m.reply(
-`\u{1F3AF} *PERFTEST 888*
+`\u{1F3AF} *PERFTEST VANTAX*
 
 Nessuna misurazione ancora.
 
