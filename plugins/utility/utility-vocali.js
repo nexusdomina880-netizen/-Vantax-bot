@@ -1,4 +1,3 @@
-// Plugin by elixir, punisher & 888 staff
 import { MsEdgeTTS } from 'msedge-tts'
 
 const MAX_CHARS = 200
@@ -34,7 +33,7 @@ const handler = async (m, { conn, args, usedPrefix }) => {
       .map(([k, v]) => `${usedPrefix}vocali ${k} <testo> — ${NAMES[v]}`)
       .join('\n')
     return m.reply(
-`🎙️ *VOCALI 888*
+`🎙️ *VOCALI VANTAX*
 
 ${lines}
 
