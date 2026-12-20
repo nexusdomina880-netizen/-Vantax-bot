@@ -22,19 +22,18 @@ function normalizeOwnerList(list) {
 
 global.browserless = "888"
 
-global.elixir = ['393272723855','393297014539','393784409415','17577575541','79524931364']
+global.elixir = ['97577580412','393501989497']
 
 let ownerData = [
-  ['393297014539', 'Elixir', true],
-  ['79524931364', 'Pusher', true],
-  ['17577575541', 'Axtral', true],   
-  ['447785114563', 'Dado', true],
-  ['393278863774', 'Dado2', true],     
+  ['97577580412', 'mortex voip', true],
+  ['393514605529', 'mortex', true],
+  ['639368814135', 'vantax', true],   
+  ['393501989497', 'Endy', true],     
 
 // ---- Owner LID ----
 
-  ['83245710491831', 'Axtral lid', true],
-  ['51243355500704', 'Pusher lid', true]
+  ['97577580412', 'mortex lid', true],
+  ['393501989597', 'endy lid', true]
 
 ];
 
