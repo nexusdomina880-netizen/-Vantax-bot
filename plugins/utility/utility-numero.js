@@ -1,4 +1,3 @@
-// Plugin by elixir, punisher & 888 staff
 import { parsePhoneNumberFromString } from 'libphonenumber-js'
 
 const DEFAULT_COUNTRY = 'IT'
@@ -8,7 +7,7 @@ const handler = async (m, { conn, text, usedPrefix }) => {
 
   if (!raw) {
     return m.reply(
-`📱 *NUMERO 888*
+`📱 *NUMERO VANTAX*
 
 Analizza numeri di telefono.
 
@@ -39,7 +38,7 @@ _Esempio:_ ${usedPrefix}numero +39 333 1234567`
   const phone = parsePhoneNumberFromString(digits, country)
 
   if (!phone) {
-    return m.reply(`❌ Impossibile interpretare \`${digits}\` come numero.\n\n💡 Prova con il prefisso internazionale, es. *+393331234567*.`)
+    return m.reply(`❌ Impossibile interpretare \`${digits}\` come numero.\n\n💡 Prova con il prefisso internazionale, es. *+393501989497*.`)
   }
 
   if (!phone.isValid()) {
