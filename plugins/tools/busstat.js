@@ -1,4 +1,3 @@
-// Plugin by elixir, punisher & 888 staff
 import { busStats, busWorst, busReset, DEFAULTS } from '../../lib/bus.js'
 import state from '../../lib/state.js'
 
@@ -32,7 +31,7 @@ _Il file viene salvato in data/state.json._`
 
   if (!all.length) {
     return m.reply(
-`🚌 *BUS 888*
+`🚌 *BUS VANTAX*
 
 Nessun plugin ancora eseguito attraverso il bus.
 
@@ -53,7 +52,7 @@ Nessun plugin ancora eseguito attraverso il bus.
   })
 
   return m.reply(
-`🚌 *BUS 888*
+`🚌 *BUS VANTAX*
 
 📈 Plugin monitorati: *${all.length}*
 ⏱️ Timeout totali: *${timeouts}*
