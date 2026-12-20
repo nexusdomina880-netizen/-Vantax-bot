@@ -12,10 +12,10 @@ let handler = async (m, { conn, command, text }) => {
     return m.reply("❌ Devi inserire un numero valido.")
 
   if (deposito < 0)
-    return m.reply(`❌ Non puoi depositare *${deposito} 888COIN*.`)
+    return m.reply(`❌ Non puoi depositare *${deposito} VXCOIN*.`)
 
   if (deposito > users[who].money)
-    return m.reply(`❌ Non hai abbastanza soldi nel portafoglio.\n💼 Hai *${users[who].money} 888COIN*`)
+    return m.reply(`❌ Non hai abbastanza soldi nel portafoglio.\n💼 Hai *${users[who].money} VXCOIN*`)
 
   users[who].bank += deposito
   users[who].money -= deposito
@@ -26,10 +26,10 @@ let handler = async (m, { conn, command, text }) => {
     `
 🏦 *Deposito completato*
 
-Hai depositato *${deposito} 888COIN* nel tuo conto bancario.
+Hai depositato *${deposito} VXCOIN* nel tuo conto bancario.
 
-💳 Banca: *${users[who].bank} 888COIN*
-💼 Portafoglio: *${users[who].money} 888COIN*
+💳 Banca: *${users[who].bank} VXCOIN*
+💼 Portafoglio: *${users[who].money} VXCOIN*
 `.trim(),
     m
   )
