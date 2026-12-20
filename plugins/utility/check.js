@@ -1,4 +1,4 @@
-// Plugin by Elixir, Punisher & 888 staff
+// Plugin by Endy
 
 let handler = async (m, { conn, text }) => {
   try {
@@ -273,7 +273,7 @@ function formatAdvancedReport(userName, tagUtente, scanData) {
   }
   let riskIcon = scanData.risk.level === 'high' ? '🔴' : scanData.risk.level === 'medium' ? '🟡' : '🟢';
   let report = `╭━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╮
-┃ 🛡️ *888 ADVANCED DEVICE SCANNER*
+┃ 🛡️ *VANTAX ADVANCED DEVICE SCANNER*
 ┃ 📡 *ANALISI COMPLETA DISPOSITIVO*
 ╰━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╯
 
@@ -338,7 +338,7 @@ ${deviceIcon} *DISPOSITIVO RILEVATO:*
 ┃ _Identificativo unico dispositivo_
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-⚡ *888 ADVANCED SCANNER v3.0*
+⚡ *VANTAX ADVANCED SCANNER v3.0*
 _Analisi completata con successo_`;
   return report;
 }
