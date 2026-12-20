@@ -1,4 +1,3 @@
-// Plugin by elixir, punisher & 888 staff
 import fs from 'fs'
 import os from 'os'
 import path from 'path'
