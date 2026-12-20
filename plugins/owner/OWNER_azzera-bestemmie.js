@@ -1,4 +1,3 @@
-//Plugin by punisher, elixir & 888 staff
 
 const handler = async (m) => {
   const text = m.text; 
