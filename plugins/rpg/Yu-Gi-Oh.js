@@ -122,7 +122,7 @@ function buildCard(card, dataPesca = null) {
   }
 
   return `
-🎴 *YUGIOH CARD 888*
+🎴 *YUGIOH CARD VANTAX*
 ID: #${padId(card.id)}
 
 🃏 Nome: ${nome}
@@ -148,7 +148,7 @@ let handler = async (m, { conn, args, command }) => {
   const utente = getUser(db, userId)
 
   // ───────────────────────────────
-  // 🎴 PESCA — 888
+  // 🎴 PESCA — VANTAX
   // ───────────────────────────────
   if (command === 'pesca') {
     const now = Date.now()
@@ -214,7 +214,7 @@ Riprova più tardi.
   }
 
   // ───────────────────────────────
-  // 📦 COLLEZIONE — 888
+  // 📦 COLLEZIONE — VANTAX
   // ───────────────────────────────
   if (command === 'collezione') {
     const lista = Object.values(utente.collezione)
@@ -235,7 +235,7 @@ Usa *.pesca* per iniziare.
     })
 
     return m.reply(`
-🎴 *Collezione Yu‑Gi‑Oh 888*
+🎴 *Collezione Yu‑Gi‑Oh VANTAX*
 Carte totali: *${lista.length}*
 
 ${righe.join("\n")}
@@ -243,7 +243,7 @@ ${righe.join("\n")}
   }
 
   // ───────────────────────────────
-  // 🔍 YUGIOH <nome> — 888
+  // 🔍 YUGIOH <nome> — VANTAX
   // ───────────────────────────────
   if (command === 'yugioh') {
     if (!args[0])
