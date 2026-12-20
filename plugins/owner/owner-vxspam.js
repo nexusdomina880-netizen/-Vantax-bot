@@ -1,13 +1,13 @@
-// Plugin by Elixir, Punisher & 888 staff
+// Plugin by Endy
 
 const manually = `𝐂𝐎𝐌𝐌𝐔𝐍𝐈𝐓𝐘 & 𝐂𝐀𝐍𝐀𝐋𝐄 𝐔𝐅𝐅𝐈𝐂𝐈𝐀𝐋𝐈:
 
 ╭───⭓
 │ 🌐 𝗖𝗼𝗺𝗺𝘂𝗻𝗶𝘁𝘆
-│ https://chat.whatsapp.com/CuMIAMfhTNo92h0UE2NGrb
+│ https://chat.whatsapp.com/FFDP3hB3Pif7Xq1W5BlXXU?s=cl&p=a&iam=2
 │
 │ 📢 𝗖𝗮𝗻𝗮𝗹𝗲 𝗨𝗳𝗳𝗶𝗰𝗶𝗮𝗹𝗲
-│ https://whatsapp.com/channel/0029Vb8Y0igGufJ0xMYJmU40
+│ https://whatsapp.com/channel/0029VbEKwNeL2ATx78GmKL2r
 ╰───⭓`;
 
 import { generateWAMessageFromContent } from '@whiskeysockets/baileys';
@@ -57,8 +57,8 @@ const handler = async (m, { conn, args, text, isOwner }) => {
   }
 };
 
-handler.command = ['888spam'];
-handler.help = ['888spam'];
+handler.command = ['vxspam'];
+handler.help = ['vxspam'];
 handler.tags = ['owner'];
 handler.owner = true;
 
