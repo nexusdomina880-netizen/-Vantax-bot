@@ -1,4 +1,3 @@
-// Plugin by elixir & punisher
 export const staffGroupJid = '120363427251015414@g.us';
 
 export const staffInviteLink = "https://chat.whatsapp.com/FWBiNWDFqODJFewlEtlzEz";
