@@ -1,4 +1,3 @@
-//Plugin by punisher, elixir & 888 staff
 
 import * as baileys from '@whiskeysockets/baileys';
 
