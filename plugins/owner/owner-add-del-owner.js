@@ -1,4 +1,3 @@
-//Plugin fatto da Axtral_WiZaRd
 import fs from 'fs';
 
 const getOwnerNumbers = (conn, value) => {
