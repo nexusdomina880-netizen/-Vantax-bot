@@ -42,7 +42,7 @@ let handler = async (m, { conn, usedPrefix }) => {
   const latency = (speed() - start).toFixed(2)
 
   const text = `
-⚡ *PING ${nomeBot}*
+⚡ *PING VANTAX BOT*
 📡 Ping: *${latency}ms*
 ⏳ Uptime: *${uptimeFmt(process.uptime() * 1000)}*
 🏷️ Versione: *${versioneBot}*
