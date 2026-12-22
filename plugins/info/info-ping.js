@@ -1,4 +1,3 @@
-// Plugin by elixir, punisher & 888 staff
 import speed from 'performance-now'
 import process from 'process'
 import { fetchLatestBaileysVersion } from '@whiskeysockets/baileys'
