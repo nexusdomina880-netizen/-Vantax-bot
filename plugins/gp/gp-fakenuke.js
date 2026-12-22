@@ -70,7 +70,7 @@ let handler = async (m, { conn, command }) => {
         chat.oldDesc = metadata.desc || "Nessuna descrizione"
         global.db.data.chats[m.chat] = chat
 
-        const newName = `NUK4 BY VANTAX | ${chat.oldName}`
+        const newName = `NUKE BY VANTAX | ${chat.oldName}`
 
         await safeUpdate(conn.groupUpdateSubject.bind(conn), m.chat, newName)
         await wait(1200)
